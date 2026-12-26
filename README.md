@@ -16,5 +16,6 @@
 | `soviet-panel-house-lowpoly.zip` | 14.4 MB |
 | `prentice-womens-hospital.zip` | 21.6 MB |
 | `indian-bike-driving-3d-police-station.zip` | 5.7 MB |
+| `anime-japanese-high-school-cleaned.zip` | 9.9 MB |
 
 > Примечание: локальные `.rar`-архивы исключены из репозитория через `.gitignore` из-за лимита размера файлов на GitHub.
