@@ -20,5 +20,9 @@
 | `IBuilding49MAX.zip` | 75.6 MB |
 | `Cinema_hall.fbx` | 0.7 MB |
 | `52ad2e627a1a48ae95754689979be6ad.zip` | 46.2 MB |
+| `1274_FBX (1).rar` | 0.2 MB |
+| `soviet-garage.zip` | 55.9 MB |
+| `woolworths-big-w-australian-commercial-building.zip` | 60.7 MB |
+| `church.zip` | 7.3 MB |
 
 > Примечание: локальные `.rar`-архивы исключены из репозитория через `.gitignore` из-за лимита размера файлов на GitHub.
